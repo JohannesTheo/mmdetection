@@ -1,3 +1,10 @@
+> [!NOTE]
+> **Fork notice (`robust-detection-baselines`):** Based on upstream MMDetection `v3.3.0` (`cfd5d3a9`).
+> - `mmdet/__init__.py` & `requirements/mminstall.txt`: allow `mmcv==2.2.0` (`mmcv < 2.2.1`) for prebuilt PyTorch 2.4 + CUDA 12.1 wheels.
+> - `setup.py`: remove unused `torch` / `BuildExtension` build-time imports (`ext_modules` was already empty) for isolated `uv`/`pip` installs.
+
+---
+
 <div align="center">
   <img src="resources/mmdet-logo.png" width="600"/>
   <div>&nbsp;</div>
